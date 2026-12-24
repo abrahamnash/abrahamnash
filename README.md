@@ -1,6 +1,6 @@
-<img src="banner.svg" width="100%" alt="Abraham Nash. AI that learns from private data without moving it.">
+<img src="banner.svg" width="100%" alt="Abraham Nash. Medical doctor and computer scientist, working where AI meets health.">
 
-I'm a medical doctor and computer science PhD student at the University of Oxford ([Human Centred Computing](https://github.com/OxfordHCC)). I work on AI that can learn from sensitive data, such as health records, without that data leaving the people it belongs to.
+I'm a medical doctor and computer science PhD student at the University of Oxford ([Human Centred Computing](https://github.com/OxfordHCC)). I build AI for health: tools that help people make better decisions about their care, and open infrastructure that lets AI learn from sensitive data without taking it from the people it belongs to.
 
 [Oxford](https://www.cs.ox.ac.uk/people/abraham.nash/) · [ORCID 0009-0007-1187-1708](https://orcid.org/0009-0007-1187-1708) · [LinkedIn](https://www.linkedin.com/in/abraham-nash-866502270/) · [Farcaster](https://farcaster.xyz/abrahamnash)
 
@@ -12,6 +12,10 @@ An open-source network for training AI across everyday computers, right where th
 
 **[Try the test network](https://infinitezero.network)** · [Code](https://github.com/InfiniteZeroFoundation/DevNet) · [How it works](https://github.com/InfiniteZeroFoundation)
 
+### [Doctelligence](https://github.com/Doctelligence)
+
+An AI companion for long-term health, built by clinicians to help people make better decisions about their own care.
+
 ### [Sovereign Health](https://github.com/abrahamnash/sovereign-health)
 
 Papers on health infrastructure that a community or country could run for itself, with patients in control of their own data.
@@ -19,8 +23,6 @@ Papers on health infrastructure that a community or country could run for itself
 ### [Use It or Lose It](https://github.com/abrahamnash/nft-pos-validator-system)
 
 Solidity contracts testing whether validators can lease the right to secure a network, rather than buy it with tokens.
-
-I'm also the founder of [Doctelligence](https://github.com/Doctelligence).
 
 ## Papers
 
